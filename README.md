@@ -3,15 +3,7 @@
 ## Project overview
 This project analyzes customer engagement and product utilization to understand their relationship with bank customer churn. It includes a processed dataset, transparent derived indicators, and a Streamlit dashboard.
 
-## Dataset
-- Source file: `European_Bank.csv` (provided for this project)
-- Processed file: `processed_customer_engagement.csv`
-- Rows after exact-duplicate removal: 10,000
-- Customer ID duplicates: 0
-- Missing values in the original columns: 0
-- Target: `Exited` (1 = customer exited, 0 = retained)
 
-The uploaded dataset includes a `Year` column in addition to the columns listed in the project brief. It is preserved in the processed output.
 
 ## Derived columns
 - `EngagementProfile`: mutually exclusive rule-based customer profile.
@@ -31,17 +23,7 @@ Thresholds are calculated from the supplied dataset and should not be interprete
 3. Inactive high-balance: inactive member with balance at or above the dataset's 75th percentile.
 4. Inactive disengaged: all other inactive members.
 
-## Run locally
-1. Install Python 3.9 or newer.
-2. Place `app.py`, `requirements.txt`, and `processed_customer_engagement.csv` in the same folder.
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Start the dashboard:
-   ```bash
-   streamlit run app.py
-   ```
+
 
 ## Deploy on Streamlit Community Cloud
 1. Push these files to a GitHub repository.
@@ -50,13 +32,6 @@ Thresholds are calculated from the supplied dataset and should not be interprete
 4. Set the main file path to `app.py`.
 5. Deploy.
 
-## GitHub upload checklist
-- `app.py`
-- `requirements.txt`
-- `processed_customer_engagement.csv`
-- `README.md`
-- `data_dictionary.md`
-- `research_summary.md`
 
 ## Important privacy note
 The dataset contains customer identifiers and surnames. Do not make customer-level identifiable data publicly available unless you have permission. For a public GitHub repository, remove `CustomerId` and `Surname` or make the repository private. This project output retains them to support your local analysis; create an anonymized copy before public sharing.
